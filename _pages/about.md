@@ -41,4 +41,4 @@ Previously, I earned my bachelor's degree from <span class="bio-logo" aria-hidde
 <h1 id="services">Services</h1>
 - Conference Reviewer: NeurIPS, ICLR, ICML, CVPR, ACL ARR, ICASSP
 - Journal Reviewer: IEEE Access, TOIS, TMLR
-- Workshop Organizer: [The First Workshop on Personalized Generative AI (@CIKM2023)](https://sites.google.com/view/pgai2023/home), [The Second Workshop on Generative Information Retrieval (@SIGIR2024)](https://coda.io/@sigir/gen-ir-24)
+- Workshop Organizer: [Workshop on Personalized Generative AI (@CIKM2023)](https://sites.google.com/view/pgai2023/home), [Workshop on Generative Information Retrieval (@SIGIR2024)](https://coda.io/@sigir/gen-ir-24)
