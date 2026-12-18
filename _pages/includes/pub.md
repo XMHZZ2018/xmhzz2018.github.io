@@ -22,7 +22,7 @@
       <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.15347v1">EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator</a></h3>
       <p class="publication-authors"><strong>Ziyan Jiang</strong>, Yang Li, Zeyu Leo Liu, Ye Liu, Shiyu Chang, Shafiq Joty, Semih Yavuz</p>
       <div class="publication-topics"><span data-topic="agents">Agents</span><span data-topic="post-training">Post-training</span></div>
-      <div class="publication-links"><a href="https://arxiv.org/abs/2612.15347v1">Paper</a></div>
+      <div class="publication-links"><a href="https://arxiv.org/abs/2612.15347v1">Paper</a> <a href="https://self-evolving-agents.salesforceresearch.ai/">Website</a></div>
     </li>
     <li class="publication" data-role="collaborator" data-topics="agents multimodal post-training" id="paper-worldauditor">
       <div class="publication-meta"><span class="publication-venue">Preprint</span></div>
