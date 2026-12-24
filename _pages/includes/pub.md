@@ -17,6 +17,19 @@
     <p class="publication-results" role="status" aria-live="polite" aria-atomic="true"></p>
   </div>
   <ul class="publication-list">
+    <li class="publication" data-role="collaborator" data-topics="agents evaluation" id="paper-websitebench">
+      <div class="publication-meta"><span class="publication-venue">Preprint</span></div>
+      <h3 class="publication-title"><a href="https://arxiv.org/pdf/2612.39766">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</a></h3>
+      <details class="publication-authors author-list">
+        <summary>
+          <span class="author-preview">Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, … (including&nbsp;<strong>Ziyan&nbsp;Jiang</strong>)</span>
+          <span class="author-toggle"><span class="author-show">Show all 55 authors</span><span class="author-hide">Hide full list</span></span>
+        </summary>
+        <div class="author-full">Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, Yipeng Zhu, Xinrui Qin, Xiangchao Chen, Zelin Zhao, Zining Huang, Yueyang Wang, Zehao Jin, Wenlong Deng, Jingyuan Zhang, Mingyang Gao, Jingzhe Ding, Xingwei Qu, Jiajun Shi, Keming Wu, <strong>Ziyan Jiang</strong>, Weicheng Gu, Xian Wu, Xueguang Ma, Wentao Ma, Yi Lu, Yuyu Zhang, Jimmy Lin, Haodong Duan, Rui Meng, Ge Zhang, Dongfu Jiang, Wenhu Chen, Ping Nie, Shen Yan, Kelsey R. Allen</div>
+      </details>
+      <div class="publication-topics"><span data-topic="agents">Agents</span><span data-topic="evaluation">Evaluation &amp; Benchmark</span></div>
+      <div class="publication-links"><a href="https://arxiv.org/pdf/2612.39766">Paper</a> <a href="https://website-bench.com/">Website</a> <a href="https://github.com/TIGER-AI-Lab/WebsiteBench">Code</a></div>
+    </li>
     <li class="publication" data-role="lead" data-topics="agents post-training" id="paper-evohint">
       <div class="publication-meta"><span class="publication-venue">Preprint</span></div>
       <h3 class="publication-title"><a href="https://arxiv.org/abs/2612.15347v1">EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator</a></h3>

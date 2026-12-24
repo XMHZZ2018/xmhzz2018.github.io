@@ -167,6 +167,47 @@
     strong { color: #465363; font-weight: 600; }
   }
 
+  .author-list {
+    summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.15rem 0.65rem;
+      cursor: pointer;
+      list-style: none;
+
+      &::-webkit-details-marker { display: none; }
+      &:focus-visible { outline: 2px solid #376285; outline-offset: 2px; }
+      &:hover .author-toggle { text-decoration: underline; }
+    }
+
+    .author-toggle {
+      color: #376285;
+      font-size: 0.75rem;
+      white-space: nowrap;
+
+      &::after {
+        content: "";
+        display: inline-block;
+        margin-left: 0.4em;
+        width: 0.45em;
+        height: 0.45em;
+        border: solid currentColor;
+        border-width: 0 1px 1px 0;
+        transform: translateY(-0.2em) rotate(45deg);
+      }
+    }
+
+    .author-hide { display: none; }
+    .author-full { margin-top: 0.25rem; }
+
+    &[open] {
+      .author-preview, .author-show { display: none; }
+      .author-hide { display: inline; }
+      .author-toggle::after { transform: rotate(225deg); }
+    }
+  }
+
   .publication-topics {
     display: flex;
     flex-wrap: wrap;
